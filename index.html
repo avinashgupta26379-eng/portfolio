@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avinash Gupta | Portfolio</title>
+  <meta name="description" content="Avinash Gupta, B.Tech CS-DS student. HTML, CSS aur JavaScript projects.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#home" class="logo">Avinash<span>.</span></a>
+
+      <nav class="links" id="links" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeBtn" class="icon-btn" aria-label="Theme badlo">🌙</button>
+        <button id="menuBtn" class="icon-btn menu-btn" aria-label="Menu kholo" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="hello">Namaste, main</p>
+          <h1>Avinash Gupta</h1>
+          <p class="typing">Main ek <span id="typed"></span><span class="cursor">|</span></p>
+          <p class="hero-text">B.Tech second year ka student (CS-DS branch). Abhi HTML, CSS aur JavaScript seekh raha hoon aur chhote-chhote projects bana raha hoon.</p>
+          <div class="hero-btns">
+            <a href="#projects" class="btn">Mere projects</a>
+            <a href="#contact" class="btn ghost">Contact karo</a>
+          </div>
+        </div>
+
+        <!-- Photo: agar photo.jpg na mile to AG likha dikhega -->
+        <div class="avatar">
+          <span class="avatar-fallback" aria-hidden="true">c:\Users\avina\Downloads\photo.jpg</span>
+          <img src="photo.jpg" alt="Avinash Gupta ki photo" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2>About me</h2>
+        <div class="about-grid">
+          <p>
+            Mera naam Avinash Gupta hai. Main B.Tech second year mein CS-DS (Computer Science, Data Science) branch mein padh raha hoon.
+            Mujhe websites banana pasand hai, aur main HTML, CSS aur JavaScript ke basics par kaam kar raha hoon. Mere liye har naya project seekhne ka ek naya mauka hai.
+          </p>
+          <ul class="facts">
+            <li><strong>Naam</strong> Avinash Gupta</li>
+            <li><strong>Course</strong> B.Tech, 2nd Year</li>
+            <li><strong>Branch</strong> CS-DS</li>
+            <li><strong>Email</strong> avinashgupta26379@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <p class="sub">Abhi basic level par hoon aur roz practice kar raha hoon.</p>
+
+        <div class="skill-grid">
+          <div class="skill">
+            <div class="skill-top"><span>HTML</span><span>Basic</span></div>
+            <div class="bar"><div class="fill" data-level="70"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span>CSS</span><span>Basic</span></div>
+            <div class="bar"><div class="fill" data-level="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span>JavaScript</span><span>Basic</span></div>
+            <div class="bar"><div class="fill" data-level="55"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="sub">Ye mere banaye hue 4 projects hain. Sab HTML, CSS aur JavaScript se bane hain.</p>
+
+        <div class="project-grid">
+          <article class="card">
+            <div class="card-icon">🧮</div>
+            <h3>Calculator</h3>
+            <p>Basic calculator jisme jod, ghata, guna, bhaag, percent aur keyboard support hai.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a class="card-link" href="https://github.com/avinashgupta26379-eng" target="_blank" rel="noopener">GitHub par dekho</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">❌</div>
+            <h3>Tic Tac Toe</h3>
+            <p>Do players ka game jisme jeetne wali line highlight hoti hai aur score bhi chalta rehta hai.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a class="card-link" href="https://github.com/avinashgupta26379-eng" target="_blank" rel="noopener">GitHub par dekho</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🪪</div>
+            <h3>ID Card Generator</h3>
+            <p>Details bharo, photo lagao aur ID card ko PNG mein download ya print karo.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a class="card-link" href="https://github.com/avinashgupta26379-eng" target="_blank" rel="noopener">GitHub par dekho</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🥐</div>
+            <h3>Bakery Website</h3>
+            <p>Bootstrap wali responsive bakery website jisme menu filter, cart aur contact form hai.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Bootstrap</span></div>
+            <a class="card-link" href="https://github.com/avinashgupta26379-eng" target="_blank" rel="noopener">GitHub par dekho</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="sub">Kuch poochna ho ya saath kaam karna ho, message bhejo.</p>
+
+        <div class="contact-grid">
+          <form id="contactForm" novalidate>
+            <label>Aapka naam
+              <input type="text" id="cName" required minlength="2" autocomplete="name">
+              <small class="err" id="eName"></small>
+            </label>
+            <label>Aapka email
+              <input type="email" id="cEmail" required autocomplete="email">
+              <small class="err" id="eEmail"></small>
+            </label>
+            <label>Message
+              <textarea id="cMsg" rows="5" required></textarea>
+              <small class="err" id="eMsg"></small>
+            </label>
+            <button type="submit" class="btn">Message bhejo</button>
+            <p class="note" id="formNote"></p>
+          </form>
+
+          <div class="contact-info">
+            <h3>Seedha mujhse milo</h3>
+            <p><strong>Email</strong><br><a href="mailto:avinashgupta26379@gmail.com">avinashgupta26379@gmail.com</a></p>
+            <p><strong>GitHub</strong><br><a href="https://github.com/avinashgupta26379-eng" target="_blank" rel="noopener">github.com/avinashgupta26379-eng</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Avinash Gupta. Sabhi adhikar surakshit.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
